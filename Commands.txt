@@ -1,0 +1,15 @@
+To setup the virtual envirenment :- python -m venv venv
+To activate virtual environment :- venv\Scripts\Activate
+To fetch the .yaml file :- wget "https://airflow.apache.org/docs/apache-airflow/stable/docker-compose.yaml" -OutFile "docker-compose.yaml"
+Command to create the files at once in Powershell :- New-Item -ItemType Directory -Path .\dags, .\logs, .\plugins, .\config
+Command to create the file in CMD :- mkdir <filename>
+
+
+Command to get Security Identifier (SID)(UID in macOS) :- [System.Security.Principal.WindowsIdentity]::GetCurrent().User.Value
+
+Command to set any value in the .env or any other file :- 
+	$uid = [System.Security.Principal.WindowsIdentity]::GetCurrent().User.Value
+	Set-Content -Path .env -Value "AIRFLOW_UID=$uid"
+
+
+

@@ -1,0 +1,11 @@
+# Access PostgreSQL container and open psql shell
+docker exec -it postgres_db psql -U airflow -d ecommerce_db  
+
+# Reset PostgreSQL user password
+ALTER USER airflow WITH PASSWORD 'airflow';  
+
+# Exit psql shell
+\q  
+
+# Restart PostgreSQL container
+docker restart postgres_db  

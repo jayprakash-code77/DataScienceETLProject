@@ -1,0 +1,5 @@
+ELT video:- https://www.youtube.com/watch?v=OW5OgsLpDCQ
+Airflow basics Youtube :- https://www.youtube.com/watch?v=5peQThvQmQk
+Install Apache Airflow using docker :- https://www.youtube.com/watch?v=Fl64Y0p7rls
+
+

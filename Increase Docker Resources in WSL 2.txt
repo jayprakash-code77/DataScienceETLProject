@@ -1,0 +1,14 @@
+1)Navigate to this path :- C:\Users\YourUsername\
+2)Create a file named ".wslconfig"
+3)Put the following code in the file :-
+
+	[wsl2]
+	memory=6GB  # Set at least 4GB for Airflow
+	processors=4  # Set number of CPU cores
+	swap=4GB  # Set swap memory (optional)
+
+4)wsl --shutdown
+5)wsl --status
+
+
+
